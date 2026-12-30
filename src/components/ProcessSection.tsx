@@ -67,7 +67,7 @@ export const ProcessSection: React.FC = () => {
           {/* Visual Side: Galvanizing & Plant Photo */}
           <div className="lg:col-span-5 relative min-h-[280px] lg:min-h-full">
             <img
-              src={UPLOADED_PRODUCT_IMAGES['63']}
+              src={UPLOADED_PRODUCT_IMAGES['Hot dip mounting']}
               alt="RK Engineering hot-dip galvanized steel product"
               className="w-full h-full object-cover"
               referrerPolicy="no-referrer"

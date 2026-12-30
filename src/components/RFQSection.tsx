@@ -111,7 +111,7 @@ export const RFQSection: React.FC<RFQSectionProps> = ({
     <section id="rfq-section" className="scroll-mt-24 border-b border-slate-200 bg-slate-50 py-8 sm:py-10">
       <div className="mx-auto max-w-[84rem] px-4 sm:px-6 lg:px-8">
         <div className="grid items-start gap-5 lg:grid-cols-[0.44fr_0.56fr] lg:gap-6">
-          <aside className="rounded-lg bg-blue-950 p-7 text-white shadow-sm sm:p-8">
+          <aside className="rounded-lg bg-blue-950 p-7 text-white shadow-sm sm:p-8 lg:sticky lg:top-24 lg:self-start">
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-blue-200">RK Engineering &amp; Galvanizers</p>
             <h1 className="mt-2.5 text-2xl font-extrabold tracking-tight">GET IN TOUCH WITH US</h1>
             <p className="mt-2 text-sm leading-relaxed text-blue-100 sm:text-base">

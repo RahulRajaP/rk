@@ -18,6 +18,7 @@ import { CtaTags, EXPORT_CTA_TAGS, PROJECT_CTA_TAGS } from '../components/CtaTag
 import { IndustriesSection } from '../components/IndustriesSection.tsx';
 import { FAQSection } from '../components/FAQSection.tsx';
 import { PRODUCTS } from '../data/products.ts';
+import { UPLOADED_PRODUCT_IMAGES } from '../data/productImages.ts';
 import aboutImage1 from '../assets/images/d1.jpeg';
 import aboutImage2 from '../assets/images/d2.jpeg';
 import aboutImage3 from '../assets/images/d3.jpeg';
@@ -72,6 +73,7 @@ const CABLE_TRAY_CTA_CARDS = [
   {
     label: 'Industrial projects',
     region: 'Africa',
+    image: UPLOADED_PRODUCT_IMAGES['cable tray'],
     title: 'Cable Tray Solutions for African Projects',
     description:
       'Explore cable tray types, industrial applications, galvanizing capabilities, manufacturing capacity, and the export enquiry process.',
@@ -81,6 +83,7 @@ const CABLE_TRAY_CTA_CARDS = [
   {
     label: 'Importers & distributors',
     region: 'Africa',
+    image: UPLOADED_PRODUCT_IMAGES['Power Generation'],
     title: 'Cable Tray Exporter from India to Africa',
     description:
       'Review bulk order requirements, destination information, quotation requirements, and how to enquire about importing cable trays from India.',
@@ -90,6 +93,7 @@ const CABLE_TRAY_CTA_CARDS = [
   {
     label: 'Corrosion protection',
     region: 'Africa',
+    image: UPLOADED_PRODUCT_IMAGES['Hot dip mounting'],
     title: 'Hot Dip Galvanized Cable Trays',
     description:
       'Review coating considerations, industrial applications, buyer requirements, and galvanized tray export enquiries.',
@@ -99,6 +103,7 @@ const CABLE_TRAY_CTA_CARDS = [
   {
     label: 'Industrial cable management',
     region: 'Africa',
+    image: UPLOADED_PRODUCT_IMAGES['perforated-cable-tray'],
     title: 'Perforated Cable Trays',
     description:
       'Explore perforated tray applications, selection considerations, and project-based requirements for African markets.',
@@ -108,6 +113,7 @@ const CABLE_TRAY_CTA_CARDS = [
   {
     label: 'Power infrastructure',
     region: 'Africa',
+    image: UPLOADED_PRODUCT_IMAGES['ladder-cable-tray'],
     title: 'Ladder Cable Trays for Power Projects',
     description:
       'Review ladder tray applications, engineering considerations, and quotation information for power projects.',
@@ -117,6 +123,7 @@ const CABLE_TRAY_CTA_CARDS = [
   {
     label: 'Oil & gas',
     region: 'Africa',
+    image: UPLOADED_PRODUCT_IMAGES['Power Generation'],
     title: 'Oil & Gas Cable Tray Solutions — Africa',
     description:
       'Review cable management applications for refineries, petrochemical facilities, terminals, pipelines, and coastal sites.',
@@ -126,6 +133,7 @@ const CABLE_TRAY_CTA_CARDS = [
   {
     label: 'Power & energy',
     region: 'Africa',
+    image: UPLOADED_PRODUCT_IMAGES['Transmission'],
     title: 'Power & Energy Cable Tray Solutions — Africa',
     description:
       'Explore tray categories and requirements for power generation, substations, transmission, distribution, and renewables.',
@@ -135,6 +143,7 @@ const CABLE_TRAY_CTA_CARDS = [
   {
     label: 'Industrial projects',
     region: 'United States',
+    image: UPLOADED_PRODUCT_IMAGES['cable tray'],
     title: 'Industrial Cable Tray Manufacturer — USA',
     description:
       'Review product categories, sourcing from India, technical requirements, packaging, and US buyer enquiries.',
@@ -144,6 +153,7 @@ const CABLE_TRAY_CTA_CARDS = [
   {
     label: 'Importers',
     region: 'United States',
+    image: UPLOADED_PRODUCT_IMAGES['Power Generation'],
     title: 'Cable Tray Exporter from India to the USA',
     description:
       'Explore US import considerations, export documents, packaging, shipping terms, and cable tray quotation details.',
@@ -153,6 +163,7 @@ const CABLE_TRAY_CTA_CARDS = [
   {
     label: 'Galvanized products',
     region: 'United States',
+    image: UPLOADED_PRODUCT_IMAGES['Hot dip mounting'],
     title: 'Hot Dip Galvanized Cable Trays — USA',
     description:
       'Review galvanized tray types, industrial applications, coating specifications, and US compliance confirmation.',
@@ -162,6 +173,7 @@ const CABLE_TRAY_CTA_CARDS = [
   {
     label: 'Transmission towers',
     region: 'Africa',
+    image: UPLOADED_PRODUCT_IMAGES['Transmission'],
     title: 'Transmission Tower Manufacturer for African Power Infrastructure Projects',
     description: 'Review tower structures, project requirements, documentation, and enquiry information for African power infrastructure.',
     action: 'Explore Tower Solutions',
@@ -170,6 +182,7 @@ const CABLE_TRAY_CTA_CARDS = [
   {
     label: 'Transmission towers',
     region: 'Africa',
+    image: UPLOADED_PRODUCT_IMAGES['Power Generation'],
     title: 'Transmission Tower Exporter from India to African Countries',
     description: 'Prepare an African export enquiry with tower specifications, shipping information, and destination requirements.',
     action: 'Explore Export Options',
@@ -178,6 +191,7 @@ const CABLE_TRAY_CTA_CARDS = [
   {
     label: 'Transmission towers',
     region: 'Africa',
+    image: UPLOADED_PRODUCT_IMAGES['Hot dip mounting'],
     title: 'Galvanized Transmission Tower Manufacturer for African Markets',
     description: 'Review galvanized tower requirements, coating specifications, inspection, and project enquiry details.',
     action: 'Explore Galvanized Towers',
@@ -186,6 +200,7 @@ const CABLE_TRAY_CTA_CARDS = [
   {
     label: 'Transmission towers',
     region: 'Africa',
+    image: UPLOADED_PRODUCT_IMAGES['steel'],
     title: 'Transmission Tower Supplier for Power Transmission Projects in Africa',
     description: 'Explore supplier selection, tower scope, engineering inputs, and procurement requirements for African projects.',
     action: 'Explore Power Projects',
@@ -194,6 +209,7 @@ const CABLE_TRAY_CTA_CARDS = [
   {
     label: 'Transmission towers',
     region: 'Africa',
+    image: UPLOADED_PRODUCT_IMAGES['Grating'],
     title: 'Transmission Tower Procurement Guide for African EPC Contractors',
     description: 'Use a procurement checklist for tender documents, supplier evaluation, compliance, and project delivery planning.',
     action: 'View Procurement Guide',
@@ -202,6 +218,7 @@ const CABLE_TRAY_CTA_CARDS = [
   {
     label: 'Transmission towers',
     region: 'Africa',
+    image: UPLOADED_PRODUCT_IMAGES['Power Distribution Poles'],
     title: 'Transmission Tower Supplier for Power Projects in Kenya',
     description: 'Submit Kenya project drawings, tower specifications, quantities, and delivery requirements for review.',
     action: 'Explore Kenya Enquiries',
@@ -210,6 +227,7 @@ const CABLE_TRAY_CTA_CARDS = [
   {
     label: 'Transmission towers',
     region: 'United States',
+    image: UPLOADED_PRODUCT_IMAGES['Transmission'],
     title: 'Transmission Tower Exporter from India to the USA',
     description: 'Review technical documents, import responsibilities, shipping, and export enquiry requirements for US buyers.',
     action: 'Explore Export Options',
@@ -218,6 +236,7 @@ const CABLE_TRAY_CTA_CARDS = [
   {
     label: 'Transmission towers',
     region: 'United States',
+    image: UPLOADED_PRODUCT_IMAGES['Power Generation'],
     title: 'Transmission Tower Supplier for US Power Infrastructure Projects',
     description: 'Explore project scope, supplier evaluation, standards confirmation, and delivery planning for US enquiries.',
     action: 'Explore US Tower Projects',
@@ -226,6 +245,7 @@ const CABLE_TRAY_CTA_CARDS = [
   {
     label: 'Transmission towers',
     region: 'United States',
+    image: UPLOADED_PRODUCT_IMAGES['Hot dip mounting'],
     title: 'Galvanized Transmission Tower Supplier for US Power Projects',
     description: 'Review galvanizing requirements, inspection criteria, compliance, and destination information for US projects.',
     action: 'Explore Galvanized Towers',
@@ -234,6 +254,7 @@ const CABLE_TRAY_CTA_CARDS = [
   {
     label: 'Transmission towers',
     region: 'United States',
+    image: UPLOADED_PRODUCT_IMAGES['Substation Structures'],
     title: 'Transmission Tower Procurement Guide for US EPC Contractors',
     description: 'Plan tender documents, standards confirmation, supplier evaluation, quality requirements, and logistics.',
     action: 'View Procurement Guide',
@@ -642,6 +663,15 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenRFQ, onOpenLeadPopup, 
                         : 'border-slate-200 bg-white text-slate-950 hover:bg-slate-100'
                   }`}
                 >
+                  <div className="relative -mx-5 -mt-5 h-28 overflow-hidden sm:-mx-6 sm:-mt-6">
+                    <img
+                      src={guide.image}
+                      alt=""
+                      loading="lazy"
+                      className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105 motion-reduce:transform-none motion-reduce:transition-none"
+                    />
+                    <div className={`absolute inset-0 ${isNavy ? 'bg-blue-950/35' : 'bg-white/20'}`} />
+                  </div>
                   <div className="flex items-start justify-between gap-4">
                     <span
                       className={`text-xs font-semibold uppercase tracking-[0.12em] ${

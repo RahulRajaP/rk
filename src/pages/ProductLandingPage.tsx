@@ -49,7 +49,7 @@ export const ProductLandingPage: React.FC<ProductLandingPageProps> = ({ page, on
   };
 
   // Use this page's own image; fall back to the shared default if none is set.
-  const heroImage = page.image?.[0] ?? UPLOADED_PRODUCT_IMAGES['54'];
+  const heroImage = page.image?.[0] ?? UPLOADED_PRODUCT_IMAGES['cable tray'];
 
   return (
     <>

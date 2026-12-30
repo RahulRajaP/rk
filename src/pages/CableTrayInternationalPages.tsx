@@ -3,8 +3,8 @@ import { ArrowRight, FileText, Globe2, ShieldCheck } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { UPLOADED_PRODUCT_IMAGES } from '../data/productImages.ts';
 
-const cableTrayImage = UPLOADED_PRODUCT_IMAGES['54'];
-const manufacturingImage = UPLOADED_PRODUCT_IMAGES['58'];
+const cableTrayImage = UPLOADED_PRODUCT_IMAGES['cable tray'];
+const manufacturingImage = UPLOADED_PRODUCT_IMAGES['Power Generation'];
 import {
   ExportHero,
   FaqSection,

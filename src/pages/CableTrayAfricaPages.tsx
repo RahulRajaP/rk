@@ -4,8 +4,8 @@ import { Link } from 'react-router-dom';
 import { UPLOADED_PRODUCT_IMAGES } from '../data/productImages.ts';
 import { CtaTags, EXPORT_CTA_TAGS } from '../components/CtaTags.tsx';
 
-const cableTrayImage = UPLOADED_PRODUCT_IMAGES['54'];
-const manufacturingImage = UPLOADED_PRODUCT_IMAGES['58'];
+const cableTrayImage = UPLOADED_PRODUCT_IMAGES['cable tray'];
+const manufacturingImage = UPLOADED_PRODUCT_IMAGES['Power Generation'];
 
 interface AfricanExportPageProps {
   onRequestQuote: (specs: string, cableTrayType?: string) => void;

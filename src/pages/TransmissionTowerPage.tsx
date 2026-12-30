@@ -72,7 +72,7 @@ export const TransmissionTowerPage: React.FC<TransmissionTowerPageProps> = ({ pa
           </div>
           <div className="relative">
             <img
-              src={UPLOADED_PRODUCT_IMAGES['63']}
+              src={UPLOADED_PRODUCT_IMAGES['Hot dip mounting']}
               alt={page.imageAlt}
               className="aspect-[4/3] w-full rounded-xl object-cover shadow-xl"
             />
